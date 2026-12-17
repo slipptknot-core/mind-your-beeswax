@@ -79,3 +79,9 @@ footer .mark { color: var(--red-bright); }
   main { padding-top: 2.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wiki-group { color: var(--gold-soft); font-size: 1.35rem; margin: 2.4rem 0 .6rem; border-bottom: 1px solid var(--line); padding-bottom: .35rem; }
+.wiki-list { list-style: none; padding: 0; margin: 0; }
+.wiki-list li { padding: .85rem 0; border-bottom: 1px solid rgba(201,162,39,.14); }
+.wiki-list a { font-size: 1.12em; font-weight: 700; text-decoration: none; }
+.wiki-list span { display: block; color: var(--muted); font-size: .94em; margin-top: .15rem; }
